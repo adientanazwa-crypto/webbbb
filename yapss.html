@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-size: medium;
+            font-weight: bold;
+            margin: 0;
+            padding: 70px;
+            display: flex;
+            justify-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: pink;
+
+        }   
+        .container{
+            width: 500px;
+            height: auto;
+            background: #fc8686;
+            background: radial-gradient(circle, rgba(252, 134, 134, 1) 0%, rgba(148, 187, 233, 1) 100%);
+            border-radius: 18px;
+            box-shadow: 0 2px 5ox rgba(0, 0, 0, 0.1);
+            padding: 22px;
+            margin-top: auto;
+           
+    
+        }
+        .form{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10px;
+
+        }
+         
+        .form:hover{
+            border: 3px solid lightskyblue;
+            
+            
+        }
+        .para{
+            text-align: center;
+            color: white;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        
+        .wow{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+
+        }
+
+        .yap{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+        }
+
+        .yap:hover{
+            border: 3px solid lightskyblue;
+        }
+
+        .tiktok{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+        }
+
+        .tiktok:hover{
+        border: 3px solid lightskyblue;
+        }
+
+        .youtube{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+        }
+
+        .youtube:hover{
+        border: 3px solid lightskyblue;
+        }
+
+        .instagram{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+        }
+
+        .instagram:hover{
+        border: 3px solid lightskyblue;
+        }
+        .facebook{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+            position: relative;
+        }
+
+        .facebook:hover{
+        border: 3px solid lightskyblue;
+        }
+        
+        .twitter{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+        }
+
+        .twitter:hover{
+        border: 3px solid lightskyblue;
+        }
+        .WEBSITE{
+            width: 450px;
+            height: 70px;
+            background-color: transparent;
+            color:black;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 15px;
+        }
+
+        .WEBSITE:hover{
+        border: 3px solid lightskyblue;
+        }
+
+        .pita:hover{
+        border: 3px solid lightskyblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img class="logo" src="https://ugc.production.linktr.ee/23a7578a-4824-40d9-992f-0936ac4ad891_Logo-SMK-MD.png?io=true&size=avatar-v3_0" alt="Logo" style="width: 96px; height: auto; display: block; margin: 0 auto; padding-top: 20%;">
+            <h1 style="text-align: center; color: white; font-size: 24px; margin-top: 10px; padding-top: 15px;">SMK MUTU CIKAMPEK</h1>
+            <h2 style="text-align: center; color: white; font-size: 16px; margin-top: 10px;">Jl. Raya Parakan, Cikampek Utara, Kec. Kota Baru, Kab.Karawang, Jawa Barat 41373</h2>
+            <h3 style="text-align: center; color: white; font-size: 18px; margin-top: 10px; padding-top: 6px;">· · ─ ·ʚɞ· ─ · ·</h3>
+            <h3 style="text-align: center; color: white; font-size: 18px; margin-top: 10px; padding-top: 6px;">Silahkan Mengisi Link di bawah ini!</h3>
+    </div>
+    <div class="form">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbBnYLrS3rP424LingFGVByyHfsmXhlpPwxMChHDQS2IfIYA/viewform" target="_blank" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+            <span style="width:100%; text-align:center; position:relative; z-index:1;">Google Form</span>
+            <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+        </a>
+    </div>
+    <div>
+        <div class="yap">
+            <a href="#" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative; cursor: default;">
+                <span style="width:70%; text-align:center; position:relative; z-index:1; font-size:15px;">Struktur Database Pendataan Lulusan SMK TI Muhammadiyah Cikampek</span>
+                <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+            </a>
+        </div>
+    <div class="tiktok">
+        <a href="https://www.tiktok.com/@smkmutucikampek" target="_blank" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+            <span style="width:100%; text-align:center; position:relative; z-index:1;">Tiktok</span>
+            <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+        </a>
+    </div>
+    <div class="youtube">
+        <a href="https://www.youtube.com/@smkmutucikampek" target="_blank" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+            <span style="width:100%; text-align:center; position:relative; z-index:1;">Youtube</span>
+            <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+        </a>
+    </div>
+    <div class="instagram">
+        <a href="https://www.instagram.com/smkmutucikampek/" target="_blank" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+            <span style="width:100%; text-align:center; position:relative; z-index:1;">Instagram</span>
+            <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+        </a>
+    </div>
+        <div class="facebook">
+            <a href="https://www.facebook.com/smkmutucikampek" target="_blank" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+                <span style="width:100%; text-align:center; position:relative; z-index:1;">Facebook</span>
+                <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+            </a>
+        </div>
+                
+    <div class="twitter">
+        <a href="https://twitter.com/SMKMutuCikampek" target="_blank" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+            <span style="width:100%; text-align:center; position:relative; z-index:1;">Twitter</span>
+            <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+        </a>
+    </div>
+    <div class="WEBSITE">
+        <a href="https://smkmutucikampek.sch.id/" target="_blank" style="text-decoration: none; color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+            <span style="width:100%; text-align:center; position:relative; z-index:1;">Website</span>
+            <span style="position:absolute; right:24px; font-size:22px; top:50%; transform:translateY(-50%); z-index:2;">୨୧</span>
+        </a>
+    </div>
+    
+</body>
+</html>
